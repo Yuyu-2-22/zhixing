@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: zhixing-demo
+    runtime: python
+    plan: free
+    buildCommand: python -m compileall -q server.py data_access.py
+    startCommand: python server.py --host 0.0.0.0
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8

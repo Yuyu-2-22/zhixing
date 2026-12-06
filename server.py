@@ -1,4 +1,5 @@
 """Local cross-border workbench. No third party dependencies."""
+import os
 import argparse, hashlib, json, math, sqlite3, secrets, threading, importlib.util
 from pathlib import Path
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -114,7 +115,8 @@ def handler(app):
                 if self.command=='GET' and urlsplit(self.path).path in ('/','/original-demo.html'):
                     p=ROOT/'static'/('index.html' if self.path=='/' else 'original-demo.html'); raw=p.read_bytes(); content='text/html; charset=utf-8'; code=200
                 else:
-                    if self.headers.get('Origin') and self.headers['Origin']!='http://'+self.headers.get('Host',''): raise Fault('拒绝跨站请求',403)
+                    origin=self.headers.get('Origin')
+                    if origin and origin not in ('http://'+self.headers.get('Host',''), 'https://'+self.headers.get('Host','')): raise Fault('拒绝跨站请求',403)
                     size=int(self.headers.get('Content-Length','0'))
                     if size<0 or size>65536: raise Fault('请求过大',413)
                     body=json.loads(self.rfile.read(size)) if size else {}
@@ -128,6 +130,6 @@ def handler(app):
     return Handler
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser(); p.add_argument('--port',type=int,default=8765); args=p.parse_args()
+    p=argparse.ArgumentParser(); p.add_argument('--port',type=int,default=int(os.environ.get('PORT','8765'))); p.add_argument('--host',default=os.environ.get('HOST','127.0.0.1')); args=p.parse_args()
     app=App(ROOT/'cases.sqlite',ROOT/'library'); print(f'http://127.0.0.1:{args.port}',flush=True)
-    ThreadingHTTPServer(('127.0.0.1',args.port),handler(app)).serve_forever()
+    ThreadingHTTPServer((args.host,args.port),handler(app)).serve_forever()
