@@ -5,19 +5,23 @@ from pathlib import Path
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit, parse_qs
 from data_access import DataStore
+from providers import NotConfigured, ProviderError, load_providers
 
 ROOT = Path(__file__).resolve().parent
 MARKETS = {'CN':'中国', 'US':'美国', 'GB':'英国', 'EU':'欧盟', 'SG':'新加坡', 'JP':'日本'}
 NODES = ['确认交易与目标市场','核对主体与交易安排','核对目标法域要求','核对合同与交付','核对收付款与成本','整理证据与待办']
+SYSTEM_PROMPT = '你是跨境业务资料整理助手。只依据给定证据作答，标注不确定处，不给合规结论，不编造来源。'
 
 class Fault(ValueError):
     def __init__(self, message, status=422): self.status=status; super().__init__(message)
 
 class App:
-    def __init__(self, db, library, data_path=None):
+    def __init__(self, db, library, data_path=None, providers=None):
         self.db=sqlite3.connect(db, check_same_thread=False); self.db.row_factory=sqlite3.Row
         self.lock=threading.RLock(); self.library=Path(library); self.catalog=[]
         self.data_store=DataStore(data_path or ROOT/'backend-data/database.sqlite')
+        self.providers=providers
+        self.provider_config=self.read_config()
         self.db.execute('CREATE TABLE IF NOT EXISTS cases(id TEXT PRIMARY KEY, token TEXT, revision INTEGER, data TEXT)')
         self.db.execute('CREATE TABLE IF NOT EXISTS evidence(id TEXT PRIMARY KEY, case_id TEXT, revision INTEGER, data TEXT)')
         for p in sorted(self.library.rglob('*.json')):
@@ -46,13 +50,57 @@ class App:
         if not isinstance(name,str) or len(name)>200: raise Fault('企业名称无效')
         return {'name':name,'direction':direction,'market':market}
 
+    @staticmethod
+    def read_config():
+        path=ROOT/'providers.local.json'
+        try: data=json.loads(path.read_text(encoding='utf-8'))
+        except (OSError,ValueError): return {}
+        return data if isinstance(data,dict) else {}
+
+    def provider_set(self):
+        if self.providers is not None: return self.providers()
+        return load_providers(self.provider_config)
+
+    def research(self,row,data,question):
+        """外部能力只做检索与整理，不写业务状态，不给法律结论。"""
+        llm,zhihu=self.provider_set()
+        base={'revision':row['revision'],'question':question,'evidence':[],'analysis':None,'suggestions':[],
+              'legal_conclusion':None,'state_written':False,'verified':False,'errors':[]}
+        evidence=[]
+        if zhihu.configured:
+            try: evidence=zhihu.search(question)
+            except ProviderError as e: base['errors'].append({'provider':'zhihu','message':str(e)})
+        else: base['errors'].append({'provider':'zhihu','message':'未配置知乎命令行，未发起外部请求'})
+        base['evidence']=evidence
+        if not llm.configured:
+            return dict(base,status='provider_unavailable',notice='未配置大模型接口，未发起外部请求；证据列表仅来自已配置的检索源')
+        if not evidence: base['errors'].append({'provider':'llm','message':'无外部证据，未请求模型'})
+        prompt=self.research_prompt(data,question,evidence)
+        try: base['analysis']=llm.complete(SYSTEM_PROMPT,prompt)
+        except ProviderError as e:
+            return dict(base,status='provider_error',notice=str(e))
+        return dict(base,status='ok',notice='模型生成的整理意见，仅供人工参考；证据未经核对原文，不构成法律结论')
+
+    @staticmethod
+    def research_prompt(data,question,evidence):
+        lines=['业务方向：'+data['direction'],'目标法域：'+data['market'],'公开问题：'+question,'','可用外部证据：']
+        if evidence:
+            for i,e in enumerate(evidence,1): lines.append(f"{i}. {e['title']}（{e.get('url') or '无链接'}）")
+        else: lines.append('（无）')
+        lines+=['','要求：只用上述证据回答；证据不足处明确写“证据不足”；不得给出法律通过或合规结论；不得编造来源。']
+        return '\n'.join(lines)
+
     def dispatch(self,method,path,body,token):
         with self.lock:
             return self._dispatch(method,path,body,token)
 
     def _dispatch(self,method,path,body,token):
         url=urlsplit(path); parts=url.path.strip('/').split('/'); query=parse_qs(url.query)
-        if method=='GET' and url.path=='/health': return {'status':'ok','catalog_count':len(self.catalog),'provider_configured':False}
+        if method=='GET' and url.path=='/health':
+            llm,zhihu=self.provider_set()
+            return {'status':'ok','catalog_count':len(self.catalog),'provider_configured':llm.configured,
+                    'llm_configured':llm.configured,'llm_model_set':bool(llm.model),
+                    'zhihu_cli_configured':zhihu.configured}
         if method=='POST' and url.path=='/api/cases':
             data=self.profile(body); cid=secrets.token_hex(12); key=secrets.token_urlsafe(32)
             self.db.execute('INSERT INTO cases VALUES(?,?,?,?)',(cid,key,1,json.dumps(data))); self.db.commit()
@@ -93,8 +141,7 @@ class App:
             question=body.get('question','')
             if body.get('authorized_public_question') is not True: raise Fault('仅查询用户明确授权的公开问题',403)
             if not isinstance(question,str) or not question.strip() or len(question)>2000: raise Fault('公开问题长度须为 1～2,000 字')
-            # No credentials/provider contract supplied: never simulate a real answer.
-            return {'revision':row['revision'],'status':'provider_unavailable','question':question,'evidence':[],'suggestions':[],'legal_conclusion':None,'state_written':False,'notice':'未提供看山真实凭证及接口契约，未发起外部请求'}
+            return self.research(row,data,question.strip())
         if method=='GET' and action=='report':
             return dict(self.snapshot(row,data), evidence=[], recommendations=[{'node':n,'action':'补充本案资料并核验目标法域依据','basis':[],'verified':False} for n in NODES],notice='当前版本待办报告；不含法律通过结论，旧版档案报告不参与当前业务')
         raise Fault('接口不存在',404)
@@ -112,11 +159,11 @@ def handler(app):
     class Handler(BaseHTTPRequestHandler):
         def run_request(self):
             try:
-                if self.command=='GET' and urlsplit(self.path).path in ('/','/original-demo.html'):
-                    p=ROOT/'static'/('index.html' if self.path=='/' else 'original-demo.html'); raw=p.read_bytes(); content='text/html; charset=utf-8'; code=200
+                if self.command=='GET' and urlsplit(self.path).path in ('/','/original-demo.html','/connect.html'):
+                    names={'/':'index.html','/original-demo.html':'original-demo.html','/connect.html':'connect.html'}
+                    p=ROOT/'static'/names[urlsplit(self.path).path]; raw=p.read_bytes(); content='text/html; charset=utf-8'; code=200
                 else:
-                    origin=self.headers.get('Origin')
-                    if origin and origin not in ('http://'+self.headers.get('Host',''), 'https://'+self.headers.get('Host','')): raise Fault('拒绝跨站请求',403)
+                    if self.headers.get('Origin') and self.headers['Origin'] not in ('http://'+self.headers.get('Host',''),'https://'+self.headers.get('Host','')): raise Fault('拒绝跨站请求',403)
                     size=int(self.headers.get('Content-Length','0'))
                     if size<0 or size>65536: raise Fault('请求过大',413)
                     body=json.loads(self.rfile.read(size)) if size else {}

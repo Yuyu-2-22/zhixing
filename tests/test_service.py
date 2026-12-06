@@ -3,13 +3,30 @@ from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from server import App, Fault, handler, ThreadingHTTPServer
+from providers import LLMProvider, ZhihuProvider, ProviderError, none_providers
+
+class StubLLM:
+    def __init__(self,text='整理意见',error=None):
+        self.configured=True; self.model='stub'; self.text=text; self.error=error; self.calls=[]
+    def complete(self,system,prompt):
+        self.calls.append(prompt)
+        if self.error: raise ProviderError(self.error)
+        return self.text
+
+class StubZhihu:
+    def __init__(self,items=None,error=None):
+        self.configured=True; self.items=items or []; self.error=error; self.calls=[]
+    def search(self,question):
+        self.calls.append(question)
+        if self.error: raise ProviderError(self.error)
+        return self.items
 
 class Tests(unittest.TestCase):
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory(); root=Path(self.tmp.name)
         (root/'cn.json').write_text(json.dumps({'title':'入华条例','issuingAuthority':'国务院','promulgationDate':'2019-01-01','source':{'url':'https://www.gov.cn/'}}),encoding='utf-8')
         (root/'unknown.json').write_text(json.dumps({'title':'外国法条','issuingAuthority':'未知'}),encoding='utf-8')
-        self.app=App(':memory:',root); self.c=self.app.dispatch('POST','/api/cases',{},None); self.path='/api/cases/'+self.c['id'];self.key=self.c['token']
+        self.app=App(':memory:',root,providers=none_providers); self.c=self.app.dispatch('POST','/api/cases',{},None); self.path='/api/cases/'+self.c['id'];self.key=self.c['token']
     def tearDown(self): self.app.db.close();self.tmp.cleanup()
     def call(self,action='',method='GET',body=None):return self.app.dispatch(method,self.path+action,body or {},self.key)
     def test_inbound_default(self):self.assertEqual(self.c['profile']['market'],'CN')
@@ -63,7 +80,8 @@ class Tests(unittest.TestCase):
         base='http://127.0.0.1:'+str(srv.server_port)
         try:
             with urllib.request.urlopen(base+'/health') as r:self.assertEqual(r.status,200)
-            with urllib.request.urlopen(base+'/') as r:self.assertIn('业务方向',r.read().decode())
+            with urllib.request.urlopen(base+'/') as r:self.assertIn('知行',r.read().decode())
+            with urllib.request.urlopen(base+'/connect.html') as r:self.assertIn('外部能力接入',r.read().decode())
             with self.assertRaises(urllib.error.HTTPError) as e:urllib.request.urlopen(base+self.path)
             self.assertEqual(e.exception.code,403)
             req=urllib.request.Request(base+self.path+'/report',headers={'Authorization':'Bearer '+self.key})

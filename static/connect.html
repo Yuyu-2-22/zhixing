@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>知行 · 外部能力接入</title>
+<style>
+  :root{--ink:#1b2b33;--line:#d9e2e0;--green:#1f5d4a;--warn:#8a5a12}
+  *{box-sizing:border-box}
+  body{margin:0;background:#f5f7f5;color:var(--ink);font:15px/1.75 "Microsoft YaHei",system-ui,sans-serif}
+  main{max-width:940px;margin:0 auto;padding:36px 22px 60px}
+  h1{font-size:26px;margin:0 0 6px}
+  p.sub{color:#63746c;margin:0 0 24px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;margin:0 0 18px}
+  h2{font-size:16px;margin:0 0 14px;letter-spacing:.3px}
+  .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+  label{display:block;font-size:13px;color:#56685f;margin-bottom:6px}
+  input,select,textarea{width:100%;padding:9px 10px;border:1px solid #cfdad6;border-radius:7px;font:inherit;background:#fcfdfc}
+  textarea{min-height:86px;resize:vertical}
+  button{background:var(--green);color:#fff;border:0;border-radius:8px;padding:11px 18px;font:600 14px/1 inherit;cursor:pointer}
+  button:hover{background:#2b7459}
+  button:disabled{opacity:.45;cursor:not-allowed}
+  .pill{display:inline-block;font-size:12px;padding:3px 10px;border-radius:99px;background:#eef2f0;color:#4a5d54;margin-left:8px}
+  .ok{background:#e2f1e8;color:#1f5d4a}
+  .bad{background:#fdeceb;color:#a03a2c}
+  .wait{background:#fdf3dc;color:var(--warn)}
+  pre{background:#f2f5f3;border:1px solid var(--line);border-radius:8px;padding:14px;white-space:pre-wrap;word-break:break-word;font:13px/1.7 Consolas,monospace;margin:0}
+  .note{font-size:13px;color:#6b7a72;margin:12px 0 0}
+  .kv{display:grid;grid-template-columns:120px 1fr;gap:6px 14px;font-size:14px}
+  .kv b{color:#4a5d54;font-weight:600}
+  .err{color:#a03a2c;font-size:13px}
+  ul.ev{margin:10px 0 0;padding-left:20px}
+  ul.ev li{margin:8px 0}
+  a{color:var(--green)}
+</style>
+<main>
+  <h1>外部能力接入</h1>
+  <p class="sub">本页展示当前部署服务的接入状态与一次检索请求展示出来；不写业务状态，不给法律结论。</p>
+
+  <section class="card">
+    <h2>连接状态 <span id="health" class="pill wait">检测中</span></h2>
+    <div class="kv" id="healthDetail"><b>等待</b><span>读取 /health</span></div>
+    <p class="note">模型接口与知乎命令行各自独立判定：缺少任一侧的凭证或命令，该侧就返回未配置，不会伪造结果。</p>
+  </section>
+
+  <section class="card">
+    <h2>建立档案</h2>
+    <div class="row">
+      <div><label for="name">企业名称</label><input id="name" value="示例出口企业"></div>
+      <div><label for="direction">业务方向</label><select id="direction"><option value="inbound">入华 inbound</option><option value="outbound">出海 outbound</option></select></div>
+      <div><label for="market">目标法域</label><select id="market"></select></div>
+    </div>
+    <p style="margin:16px 0 0"><button id="create">建立档案并取令牌</button> <span id="createState" class="err"></span></p>
+    <p class="note">令牌只保存在本页内存，刷新后需重建。</p>
+  </section>
+
+  <section class="card">
+    <h2>发起检索</h2>
+    <label for="question">公开问题（1～2000 字）</label>
+    <textarea id="question">出口到新加坡的普通消费品，通常需要先核实哪些准入手续？</textarea>
+    <label style="margin-top:12px"><input type="checkbox" id="auth" style="width:auto"> 我确认这是可公开检索的问题</label>
+    <p style="margin:14px 0 0"><button id="ask" disabled>发送检索请求</button> <span id="askState" class="err"></span></p>
+    <div id="result" hidden style="margin-top:18px">
+      <div class="kv" id="resultMeta"></div>
+      <p class="note" id="resultNotice"></p>
+      <div id="evidenceBox"></div>
+      <pre id="analysisBox" hidden style="margin-top:14px"></pre>
+      <pre id="errorBox" hidden style="margin-top:14px;background:#fdf1ef;border-color:#f0cdc7"></pre>
+    </div>
+  </section>
+</main>
+<script>
+const escapeHTML = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+const MARKETS = {CN:'中国',US:'美国',GB:'英国',EU:'欧盟',SG:'新加坡',JP:'日本'};
+let token = null, caseId = null, revision = null;
+
+function options(){
+  const dir = $('direction').value;
+  const keep = $('market').value;
+  $('market').innerHTML = Object.entries(MARKETS)
+    .filter(([k]) => dir === 'inbound' ? k === 'CN' : k !== 'CN')
+    .map(([k,v]) => `<option value="${k}">${v}（${k}）</option>`).join('');
+  if ([...$('market').options].some(o => o.value === keep)) $('market').value = keep;
+}
+function invalidate(){token=null;caseId=null;revision=null;$('ask').disabled=true;$('result').hidden=true;$('createState').textContent='档案方向或市场已变化，请重新建立档案';}
+$('direction').onchange = () => { options(); invalidate(); };
+$('market').onchange = invalidate;
+options();
+
+async function health(){
+  try{
+    const r = await fetch('/health', {cache:'no-store'});
+    const d = await r.json();
+    const badge = $('health');
+    badge.className = 'pill ' + (d.llm_configured ? 'ok' : 'wait');
+    badge.textContent = d.llm_configured ? '模型接口已配置' : '模型接口未配置';
+    const rows = [
+      ['模型接口', d.llm_configured ? '已配置' : '未配置（无凭证）'],
+      ['模型参数', d.llm_model_set ? '已设置' : '缺失'],
+      ['知乎命令行', d.zhihu_cli_configured ? '已配置' : '未配置（无命令）'],
+      ['资料条数', String(d.catalog_count)]
+    ];
+    $('healthDetail').innerHTML = rows.map(([k,v]) => `<b>${k}</b><span>${v}</span>`).join('');
+  }catch(e){
+    $('health').className = 'pill bad'; $('health').textContent = '服务不可达';
+    $('healthDetail').innerHTML = '<b>错误</b><span>无法读取 /health，确认 server.py 已启动</span>';
+  }
+}
+
+$('create').onclick = async () => {
+  $('createState').textContent = '';
+  try{
+    const r = await fetch('/api/cases', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({name: $('name').value, direction: $('direction').value, market: $('market').value})});
+    const d = await r.json();
+    if(!r.ok) throw new Error(d.error || r.status);
+    token = d.token; caseId = d.id; revision = d.revision;
+    $('createState').textContent = '已建立：' + caseId.slice(0,8) + '，版本 ' + revision;
+    $('createState').style.color = '#1f5d4a';
+    $('ask').disabled = false;
+  }catch(e){
+    $('createState').style.color = '#a03a2c';
+    $('createState').textContent = '建立失败：' + e.message;
+  }
+};
+
+$('ask').onclick = async () => {
+  $('askState').textContent = ''; $('ask').disabled = true;
+  $('result').hidden = true; $('analysisBox').hidden = true; $('errorBox').hidden = true;
+  try{
+    const r = await fetch(`/api/cases/${caseId}/research`, {method:'POST',
+      headers:{'Content-Type':'application/json','Authorization':'Bearer ' + token},
+      body: JSON.stringify({revision, question: $('question').value.trim(),
+        authorized_public_question: $('auth').checked})});
+    const d = await r.json();
+    if(!r.ok) throw new Error(d.error || ('HTTP ' + r.status));
+    const label = {ok:['ok','已完成'], provider_unavailable:['wait','外部能力未配置'],
+                   provider_error:['bad','外部接口失败']}[d.status] || ['wait', d.status];
+    $('resultMeta').innerHTML =
+      `<b>状态</b><span><i class="pill ${label[0]}">${label[1]}</i></span>` +
+      `<b>事实版本</b><span>${d.revision}</span>` +
+      `<b>证据条数</b><span>${d.evidence.length}</span>` +
+      `<b>法律结论</b><span>${d.legal_conclusion === null ? '不提供' : d.legal_conclusion}</span>` +
+      `<b>写入状态</b><span>${d.state_written ? '已写入' : '未写入'}</span>`;
+    $('resultNotice').textContent = d.notice || '';
+    $('evidenceBox').innerHTML = d.evidence.length
+      ? '<ul class="ev">' + d.evidence.map(e =>
+          `<li><a href="${escapeHTML(e.url) || '#'}" target="_blank" rel="noopener noreferrer">${escapeHTML(e.title)}</a>` +
+          `<span class="pill">${e.year || '年份未标'}</span> ${e.url ? '' : '<span class="err">无链接</span>'}</li>`).join('') + '</ul>'
+      : '<p class="note">没有可用外部证据。</p>';
+    if (d.analysis){ $('analysisBox').hidden = false; $('analysisBox').textContent = d.analysis; }
+    if (d.errors && d.errors.length){
+      $('errorBox').hidden = false;
+      $('errorBox').textContent = d.errors.map(e => e.provider + '：' + e.message).join('\n');
+    }
+    $('result').hidden = false;
+  }catch(e){
+    $('askState').textContent = '请求失败：' + e.message;
+  }finally{
+    $('ask').disabled = !token;
+  }
+};
+
+health();
+</script>
+</html>
