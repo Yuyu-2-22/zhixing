@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+cases.sqlite*
+.env*
+*.log

@@ -1,0 +1,8 @@
+country_region,rate_name,tenor,rate_pct,obs_date,source_url
+US,SOFR,Overnight,3.93,2026-12-03,https://fred.stlouisfed.org/series/SOFR
+US,SOFR,Overnight,3.99,2026-12-02,https://fred.stlouisfed.org/series/SOFR
+US,SOFR,Overnight,4.02,2026-12-01,https://fred.stlouisfed.org/series/SOFR
+US,SOFR,Overnight,4.03,2026-11-30,https://fred.stlouisfed.org/series/SOFR
+US,SOFR,Overnight,3.98,2026-11-27,https://fred.stlouisfed.org/series/SOFR
+US,Federal Funds Target Range (Lower),Policy,3.75,2026-10-28,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm
+US,Federal Funds Target Range (Upper),Policy,4.0,2026-10-28,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm

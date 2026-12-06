@@ -1,0 +1,242 @@
+{
+  "CICFI": {
+    "url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
+    "direction": "Import to China",
+    "prev_date": "2026-11-25",
+    "curr_date": "2026-12-02",
+    "rows": [
+      [
+        "综合指数",
+        "Index (pts)",
+        null,
+        755.62,
+        778.14,
+        3.0
+      ],
+      [
+        "欧洲航线",
+        "Index (pts)",
+        null,
+        441.91,
+        461.63,
+        4.5
+      ],
+      [
+        "地中海航线",
+        "Index (pts)",
+        null,
+        685.15,
+        698.97,
+        2.0
+      ],
+      [
+        "美西航线",
+        "Index (pts)",
+        null,
+        823.58,
+        789.75,
+        -4.1
+      ],
+      [
+        "美东航线",
+        "Index (pts)",
+        null,
+        632.92,
+        621.6,
+        -1.8
+      ],
+      [
+        "澳新航线",
+        "Index (pts)",
+        null,
+        979.12,
+        982.36,
+        0.3
+      ],
+      [
+        "日本航线",
+        "Index (pts)",
+        null,
+        1021.2,
+        1026.62,
+        0.5
+      ],
+      [
+        "韩国航线",
+        "Index (pts)",
+        null,
+        979.36,
+        972.79,
+        -0.7
+      ],
+      [
+        "东南亚航线",
+        "Index (pts)",
+        null,
+        617.24,
+        622.18,
+        0.8
+      ],
+      [
+        "南非航线",
+        "Index (pts)",
+        null,
+        964.11,
+        898.29,
+        -6.8
+      ],
+      [
+        "南美航线",
+        "Index (pts)",
+        null,
+        992.62,
+        944.3,
+        -4.9
+      ],
+      [
+        "东西非航线",
+        "Index (pts)",
+        null,
+        369.75,
+        367.45,
+        -0.6
+      ],
+      [
+        "波红航线",
+        "Index (pts)",
+        null,
+        2918.49,
+        3907.99,
+        33.9
+      ]
+    ]
+  },
+  "CCFI": {
+    "url": "https://www.sse.net.cn/index/singleIndex?indexType=ccfi",
+    "direction": "Export from China (Reference Only)",
+    "prev_date": "2026-11-27",
+    "curr_date": "2026-12-04",
+    "rows": [
+      [
+        "中国出口集装箱运价综合指数",
+        "Index (pts)",
+        null,
+        1906.81,
+        1885.8,
+        -1.1
+      ],
+      [
+        "日本航线 (JAPAN SERVICE)",
+        "Index (pts)",
+        null,
+        1070.62,
+        null,
+        null
+      ],
+      [
+        "欧洲航线 (EUROPE SERVICE)",
+        "Index (pts)",
+        null,
+        1835.88,
+        null,
+        null
+      ],
+      [
+        "美西航线 (W/C AMERICA SERVICE)",
+        "Index (pts)",
+        null,
+        1744.83,
+        null,
+        null
+      ],
+      [
+        "美东航线 (E/C AMERICA SERVICE)",
+        "Index (pts)",
+        null,
+        1848.02,
+        null,
+        null
+      ],
+      [
+        "韩国航线 (KOREA SERVICE)",
+        "Index (pts)",
+        null,
+        743.41,
+        null,
+        null
+      ],
+      [
+        "东南亚航线 (SOUTHEAST ASIA SERVICE)",
+        "Index (pts)",
+        null,
+        1544.75,
+        null,
+        null
+      ],
+      [
+        "地中海航线 (MEDITERRANEAN SERVICE)",
+        "Index (pts)",
+        null,
+        2509.76,
+        null,
+        null
+      ],
+      [
+        "澳新航线 (AUSTRALIA/NEW ZEALAND SERVICE)",
+        "Index (pts)",
+        null,
+        1816.47,
+        null,
+        null
+      ],
+      [
+        "南非航线 (SOUTH AFRICA SERVICE)",
+        "Index (pts)",
+        null,
+        2448.29,
+        null,
+        null
+      ],
+      [
+        "南美航线 (SOUTH AMERICA SERVICE)",
+        "Index (pts)",
+        null,
+        1256.59,
+        null,
+        null
+      ],
+      [
+        "东西非航线 (WEST EAST AFRICA SERVICE)",
+        "Index (pts)",
+        null,
+        1268.78,
+        null,
+        null
+      ],
+      [
+        "波红航线 (PERSIAN GULF/RED SEA SERVICE)",
+        "Index (pts)",
+        null,
+        3933.27,
+        null,
+        null
+      ]
+    ]
+  },
+  "SCFI": {
+    "url": "https://www.sse.net.cn/index/singleIndex?indexType=scfi",
+    "direction": "Export from Shanghai (Reference Only)",
+    "prev_date": "2026-11-27",
+    "curr_date": "2026-12-04",
+    "rows": [
+      [
+        "综合指数 Comprehensive Index",
+        "Index (pts)",
+        null,
+        3569.54,
+        3606.44,
+        36.9
+      ]
+    ]
+  }
+}

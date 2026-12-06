@@ -1,0 +1,49 @@
+{
+  "kb_name": "International Trade KB",
+  "kb_name_zh": "国际贸易知识库",
+  "source_plan": "international-trade-kb-plan.md",
+  "status": "skeleton_unverified",
+  "note": "架构骨架已建立，候选资源按方案原文录入，均未核验；不得作为已核实知识引用。",
+  "architecture_authority": "本文件是四层架构的唯一权威定义；README.md 与 13_跨库知识索引/01_四层架构映射.md 须与此保持一致。",
+  "layers": [
+    {"layer": 1, "name": "学科知识", "modules": ["01", "02"]},
+    {"layer": 2, "name": "规范性知识", "modules": ["03", "05", "06", "07", "11"]},
+    {"layer": 3, "name": "业务执行知识", "modules": ["08", "09", "10"]},
+    {"layer": 4, "name": "行业隐性知识", "modules": ["12"]}
+  ],
+  "shared_layer": {
+    "name": "共享语言支持",
+    "modules": ["04"],
+    "note": "跨层共享，不参与四层编号，不参与法律效力判断"
+  },
+  "modules": [
+    {"id": "00", "name": "总索引与管理规范", "priority": "P0", "type": "meta"},
+    {"id": "01", "name": "国际贸易术语", "priority": "P0", "type": "subject"},
+    {"id": "02", "name": "多国国贸教材", "priority": "P0", "type": "subject"},
+    {"id": "03", "name": "中国法律法规", "priority": "P0", "type": "normative"},
+    {"id": "04", "name": "中文与专业表达", "priority": "P1", "type": "shared_language_support"},
+    {"id": "05", "name": "国际公约与规则", "priority": "P0", "type": "normative"},
+    {"id": "06", "name": "政府政策与红头文件", "priority": "P0", "type": "normative"},
+    {"id": "07", "name": "贸易技术标准", "priority": "P0", "type": "normative"},
+    {"id": "08", "name": "业务流程与单证", "priority": "P0", "type": "execution"},
+    {"id": "09", "name": "争议与司法案例", "priority": "P1", "type": "execution"},
+    {"id": "10", "name": "贸易数据与量化模型", "priority": "P1", "type": "execution"},
+    {"id": "11", "name": "各国贸易监管制度", "priority": "P1", "type": "normative"},
+    {"id": "12", "name": "知乎与行业隐性知识", "priority": "P1", "type": "tacit", "separate_retrieval_pool": true},
+    {"id": "13", "name": "跨库知识索引", "priority": "P0", "type": "meta"},
+    {"id": "99", "name": "历史版本与归档", "priority": "-", "type": "archive"}
+  ],
+  "required_fields": [
+    "知识编号", "来源版本编号", "知识名称", "来源类型", "来源机构", "版本", "原文定位",
+    "中文释义", "适用条件", "关联知识", "有效状态", "核验状态", "来源链接", "核验日期",
+    "核-来源真实性", "核-原文一致性", "核-时效性", "核-适用性", "核-使用许可"
+  ],
+  "verification_model": {
+    "field": "核验状态",
+    "values": ["待核", "已核对原文", "已核验"],
+    "rule": "五维核验全部通过才可标为已核验并用于业务判断；已核对原文不等于可用",
+    "dimensions": ["来源真实性", "原文一致性", "时效性", "适用性", "使用许可"]
+  },
+  "index_file": "knowledge-index.jsonl",
+  "index_note": "每行一个 JSON 对象，记录路径、模块、类型、主题、适用范围、核验状态；当前 49 行均为骨架候选，非已核验知识条目"
+}

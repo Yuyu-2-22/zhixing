@@ -1,0 +1,192 @@
+[
+  {
+    "path": "gazette-cases/gazette-2003-05-7f91d35b.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-06-7138cf63.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-05-13635108.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-06-2bf7370a.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-03-74c1ccfb.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-03-4ce48b17.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-03-e1555701.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-02-f9d92406.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-08-b073c41c.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-05-5beb0c5d.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-11-45976a38.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-04-191e1a4e.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "guiding-cases/guiding-149.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "guiding-cases/guiding-193.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "guiding-cases/guiding-208.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "guiding-cases/guiding-211.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/law-62f3c8b37e.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/law-992a831900.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/law-cebfc66f11.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/law-d3c54e7893.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/sfjs-a7bc8534b4.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/sfjs-d369fc8f47.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/sfjs-df2df24bfe.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/sfjs-e630602fbf.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/sfjs-zhengju.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-14ced300c0.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-1572b7d202.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-2977c4450d.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-4cf4586d44.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-4f99d9e92c.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-544ac064a8.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-6ab68bea88.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-87621080c1.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-a3c577d934.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-a714e52d69.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-a94c132a5e.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-d28b02bd1b.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-f3cb6f0536.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "status": "needs_information",
+  "model_version": "0.1.0",
+  "calculated_at": "2026-12-05T16:48:00.364166+00:00",
+  "currency": "CNY",
+  "period": "首年",
+  "input_snapshot": {
+    "demo": true
+  },
+  "data_attribute": "合成演示及来源待核验参数",
+  "warnings": [
+    "准入待确认；经济性比较不等于准入通过",
+    "当前接口采用线性成本；等待期不计入成本，暂不支持等待期资金化"
+  ],
+  "result": {
+    "schemes": {
+      "cb": {
+        "label": "跨境电商",
+        "fixed": 180000.0,
+        "var": 76.0,
+        "marginal": 76.0,
+        "margin": 44.0,
+        "total": 1320000.0,
+        "profit": 480000.0,
+        "profit_before_delay": 480000.0,
+        "delay_cost": 0.0,
+        "bep": 4091,
+        "unit_fixed": 12.0,
+        "status": "待核实",
+        "eligible": false
+      },
+      "gt": {
+        "label": "一般贸易",
+        "fixed": 960000.0,
+        "var": 61.0,
+        "marginal": 61.0,
+        "margin": 59.0,
+        "total": 1875000.0,
+        "profit": -75000.0,
+        "profit_before_delay": -75000.0,
+        "delay_cost": 0.0,
+        "bep": 16272,
+        "unit_fixed": 64.0,
+        "status": "不满足",
+        "eligible": false,
+        "statutory_days": 128.0,
+        "path": "特殊化妆品进口注册"
+      }
+    },
+    "qty": 15000.0,
+    "price": 120.0,
+    "indifference_qty": 52000.0,
+    "gt_statutory_days": 128.0,
+    "gt_path": "特殊化妆品进口注册",
+    "cost_optimal": "跨境电商",
+    "profit_optimal": "跨境电商",
+    "recommended": null,
+    "notes": [
+      "市场规模与利润口径均为首年人民币；不同周期不得直接相加。",
+      "基准模型不把等待期折算为资金成本，避免与利润汇出模型的滞留利差成本重复计入。",
+      "准入状态为“不满足”的方案单独标记，不进入推荐候选集。",
+      "一般贸易法定审批工作日为审批口径，不含检测、补正与现场核查，且不等于自然日。"
+    ]
+  }
+}

@@ -1,0 +1,8996 @@
+[
+  {
+    "path": "gazette-cases/gazette-2003-02-a0e672b9.json",
+    "status": "existing"
+  },
+  {
+    "path": "gazette-cases/gazette-2003-04-d2bca87d.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2003-05-7f91d35b.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2003-06-9522f7ce.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-01-7e711748.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-01-ca296975.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-02-2c7659f7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-02-a683faf7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-03-031548a9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-03-36e9ae2c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-04-a1f0c139.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-04-ff901139.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-05-7135b044.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-06-3700abf6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-06-7138cf63.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-07-06e90c90.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-07-91e06ab0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-08-155be541.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-08-6285d7f9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-08-785f9e0b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-09-19731e09.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-09-bf904ae4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-10-01cc3fe3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-10-8efa70b4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-11-841f6a30.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-11-f9a644cc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-12-03d97b31.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2004-12-81f6af26.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-01-7d2108a2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-01-e05a7c57.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-02-42f0e688.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-02-d8a3c55b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-03-07147d19.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-03-3c094c6d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-04-633b109c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-04-750ca884.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-05-13635108.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-05-7d484b4f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-05-ad3a6ba8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-06-2bf7370a.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-06-9c87e869.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-06-a3775283.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-07-2eb6ce8d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-07-4b28204f.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-07-9781f072.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-08-2d67687f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-08-78621cad.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-08-81be26ea.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-08-cbc57eda.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-09-020df7b8.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-09-d586f6d8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-10-480d63c4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-10-817165b8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-11-711b1226.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-12-10731a68.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2005-12-710964c9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-01-51a470fc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-02-a123be02.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-03-3c14da71.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-03-566f7e8b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-04-6fe02d7a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-04-db051a03.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-05-1cfb1178.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-05-20def804.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-05-a2946e58.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-05-c102ce05.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-06-b236c0ff.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-06-bedef3ff.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-06-e99540a3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-07-4af7b15f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-07-b8187fbd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-07-ee0c21ea.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-08-0ebf2288.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-08-1c482b28.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-09-99881c78.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-09-d1a7abea.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-09-f98448fe.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-10-501088ce.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-10-bf50c00f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-11-92039656.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-11-9ca1c63c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-11-fe5fd189.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-12-35a4cad4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2006-12-96318e0d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-01-9800e00b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-01-ac76801a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-01-b096db69.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-02-a2d19db0.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-02-a5a08129.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-02-b63a325d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-03-7b1b2140.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-04-8c59d097.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-05-fbc2541f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-06-d5c20f00.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-06-f5cd34a7.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-07-de80ed9c.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-07-e5b6ab2e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-08-a058ad74.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-08-a275e258.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-09-2524da9d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-09-9d43b303.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-10-6447887f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-10-69b1c9b8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-10-b1dd0f56.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-11-3a9265fe.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-11-8c7d15f4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-12-4374d7b3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2007-12-d7ca1999.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-01-1fae31a7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-01-454e71e5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-01-57bafc2b.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-02-645578a3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-02-c401fa5a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-03-5606b0e7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-03-c655d880.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-04-746455b5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-05-01955cfa.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-06-0062c764.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-07-0d7d9b32.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-07-5b8c2aaa.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-08-1c33b942.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-09-77a774ca.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-09-ca41bf0e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-09-d7f45362.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-10-1d1f3b1d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-10-3bbe30c7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-11-c069dfdc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-11-d54c367a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-12-056bf2a8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-12-b901967e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2008-12-baf3fd91.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-01-22043875.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-01-9e21f36e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-02-6b650419.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-02-ff136d1b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-03-74c1ccfb.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-04-f89bbaa2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-05-d20fc59b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-06-3e06a5a2.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-07-626188a7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-08-346880b4.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-09-b88cc1ff.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-10-1c4d85ca.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-10-3e0c5442.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-11-72b4b104.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-11-eaf59f92.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-12-43243211.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2009-12-a5bd7c4d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-01-89119ed1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-01-f9b54c52.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-02-116191c1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-02-68969dd5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-03-2c5fcc46.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-03-506e81c0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-04-fabe5215.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-05-53aac379.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-05-65831065.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-05-de3c2d8a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-06-f49cd83e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-07-a870438d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-07-fe0b7bdf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-08-4ba9637a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-09-f75bd93e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-10-2c09f20f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-11-4ee41fbe.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2010-12-5a2e1c9c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-01-67d2edb3.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-02-59ddbb7a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-03-59175709.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-03-afffb91a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-04-5a705693.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-06-4e7aadd5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-07-26c68c49.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-07-bfc13693.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-08-78d44734.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-08-ecf24237.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-09-bbda88b9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-10-77634dc5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-10-8dcae02a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-11-997aad48.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-11-a8386ce6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2011-12-11c5463e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-01-cee76d57.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-01-fbe6d944.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-02-86497c7c.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-02-dace8539.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-03-4ce48b17.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-03-c0e99a7b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-03-e1555701.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-04-466a1cf5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-04-d07168f4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-05-87b502a7.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-05-fdba1082.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-06-6c41f375.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-06-df882b21.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-07-f0b94aa7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-08-edef8503.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-10-b5da5286.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-10-f798428c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-11-38bb550a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-11-b0056606.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-11-c725b480.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-12-07f5650e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-12-4f9bcb15.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-12-935bc5bd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2012-12-f3b6da06.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-01-c230f6d6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-01-f01eaf46.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-02-783d6405.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-02-f9d92406.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-03-ca9bfe37.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-04-122bafd2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-06-7c788375.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-07-e82b38b2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-08-fb536c68.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-09-13c59508.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-10-400fa18e.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-10-543538a2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-10-dfcccbf3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-11-b73d6ba1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-12-1148a92c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-12-4756a6f0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2013-12-d04c687c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-01-2e5f875c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-01-4ee2c0fc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-02-48a584e8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-02-549e6b6a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-03-670f766a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-03-936f32be.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-03-eb2f286b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-04-7195cd10.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-05-44bed593.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-06-bf8a48df.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-06-c66bc3f6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-07-029c2f2b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-07-7dab48de.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-08-0e07feeb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-08-7f487bb6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-09-d0aa8c25.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-10-03146419.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-10-5d0a592e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-11-31489d1d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-12-53c180a8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2014-12-7b27f199.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-01-02b3f87a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-01-8349c450.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-02-131b2c29.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-02-b074b7e8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-03-adf7a024.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-04-458091a0.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-05-d68ca7c4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-06-5f08270b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-07-a794e916.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-07-c8eced4b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-08-b073c41c.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-09-8e5a855a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-10-040c1d7e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-11-5c57c12e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2015-12-978bebc6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-01-60144103.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-01-720251e0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-01-af64749e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-02-85beb96a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-02-ffb967d7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-03-324a5523.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-03-60588f5a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-04-01f562a6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-04-48a9acf8.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-04-df74a7d5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-05-1e8addcb.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-05-5beb0c5d.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-06-2a592acf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-06-3b4b978f.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-06-a513de1b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-07-09427c26.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-07-2ceace02.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-07-8b7f2cd4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-08-0c2f214f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-08-4006c488.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-08-67fb66ac.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-09-65d4517d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-09-96b4d94f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-09-a852cb19.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-10-483955f0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-10-4b0b1549.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-10-be2f4b7d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-11-19b900c7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-11-23c83851.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-11-45976a38.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-12-6b8e9b8d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2016-12-ce26ed23.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-01-127069cb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-01-2f4926cb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-01-e465cca6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-02-c72c4afe.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-02-e57b5092.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-03-71349168.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-03-dd50d3d7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-04-191e1a4e.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-04-5cb8603e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-05-d22f1e22.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-06-bb06ea1a.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-07-53bfa612.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-07-92e5f894.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-08-93f9d3ab.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-08-af75afe2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-09-5ab20199.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-09-9a15a3dc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-10-7f1fa297.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-11-74cbdd7d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-12-e0cb6f10.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2017-12-e586ddc4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-01-36d20713.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-01-bef099a1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-02-008f1980.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-02-60a0f367.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-03-07b288f5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-03-f569cfc2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-05-68d7a7db.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-05-c5ea66eb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-05-d5bcc22b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-06-5d7a27f0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-06-ca298c32.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-06-e7e13387.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-07-92e2e24b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-07-e8abb04a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-07-fac7b2fc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-08-29c8af22.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-08-de322ca5.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-09-6ac53da2.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-09-fd2e1b7a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-10-7a01f7ee.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-10-b24784ec.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-11-39185a04.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-11-cf923514.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2018-12-71597101.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-01-5b737e6c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-02-812be4ef.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-03-234ed92b.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-03-d94256fb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-04-0f18ac8f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-04-f954c8b4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-05-8e874151.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-06-d321cbbf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-07-9d09b46a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-08-3105e8a1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-09-ae4e739c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-10-2bb16202.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-10-a4a968ed.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-11-5909a225.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-12-0a135ee5.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2019-12-9461d8de.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2020-01-d3d313e4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2020-02-3cd3179a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2020-02-7f030f1d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2020-03-2d2b1d40.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2020-04-003ef85c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2020-04-ded94216.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2020-05-4dc6500e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2020-05-72e04e4b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2020-06-0618445e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2020-06-61d5ee68.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2020-09-be5b072e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2020-11-42bdc695.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2020-11-dec250b7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2020-11-fc50948d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2020-12-2447a2d3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2021-01-10aaa033.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2021-01-6ab1ae6b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2021-01-faa11cc9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2021-02-08bbd998.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2021-02-cf22e4da.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2021-03-8551cfc0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2021-05-17c4a108.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2021-06-46a050aa.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2021-07-47c66f48.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2021-08-0412acd2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2021-09-02849c15.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2021-09-5f6a97d8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2021-11-74a1febe.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2021-12-7c2555bf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-01-5555e9be.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-02-26894275.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-02-f677b0f3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-03-2e87f1ad.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-03-d18935a5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-05-c104311c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-05-e6a665e2.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-06-06f1d4f9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-06-764f1dbb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-07-7e65ce38.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-09-0723892b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-09-611d964e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-10-2e49d4f8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-11-c22d01f8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-12-34f7c2dc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2022-12-a7068ac8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2023-01-d229e7b4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2023-01-e51aeb73.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2023-01-fdb0a4b0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2023-03-10b74ea8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2023-03-309c379e.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2023-05-1f4eb259.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2023-06-314b0be8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2023-06-857a12ab.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2023-07-2ef41a1b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2023-07-5725e7b5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2023-08-cb2cd144.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2023-09-da953e6d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2023-10-c192377d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2023-11-d5a57f1f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2024-01-86ad29f3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2024-03-317f1836.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2024-04-11116746.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2024-05-2573681e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2024-06-10067c2a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2024-06-ed89a043.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2024-07-f5eb23ca.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2024-08-3baa867e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2024-09-5d1b59da.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2024-10-f918b5b6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2024-11-45bf469c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2024-11-5ec2b620.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2024-11-c4d737d7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2024-12-36264676.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2024-12-b8d6b377.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2025-01-3d528094.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2025-03-e258815e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2025-04-cf6a6935.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2025-05-72c9bfa9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2025-06-a5178e28.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2025-07-254cf2ec.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2025-08-0f50c70c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2025-08-d3f21d2f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2025-09-15aecf78.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2025-10-23486c50.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2025-10-902ec607.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2025-11-b4d8b35c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2025-11-d56a5b70.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2025-12-3269749d.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "gazette-cases/gazette-2026-01-8c8f1512.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2026-01-df37e780.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2026-02-092c6812.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2026-05-7c4fa0f5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/gazette-2026-05-c502b475.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "gazette-cases/manifest.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-10.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-100.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-101.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-102.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-103.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-104.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-105.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-106.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-107.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-108.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-109.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-11.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-110.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-111.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-112.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-113.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-114.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-115.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-116.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-117.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-118.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-119.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-12.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-120.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-121.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-122.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-123.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-124.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-125.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-126.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-127.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-128.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-129.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-13.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-130.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-131.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-132.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-133.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-134.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-135.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-136.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-137.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-138.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-139.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-14.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-140.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-141.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-142.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-143.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-144.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-145.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-146.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-147.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-148.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-149.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "guiding-cases/guiding-15.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-150.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-151.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-152.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-153.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-154.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-155.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-156.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-157.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-158.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-159.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-16.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-160.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-161.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-162.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-163.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-164.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-165.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-166.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-167.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-168.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-169.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-17.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-170.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-171.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-172.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-173.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-174.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-175.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-176.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-177.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-178.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-179.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-18.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-180.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-181.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-182.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-183.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-184.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-185.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-186.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-187.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-188.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-189.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-19.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-190.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-191.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-192.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-193.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "guiding-cases/guiding-194.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-195.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-196.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-197.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-198.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-199.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-20.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-200.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-201.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-202.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-203.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-204.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-205.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-206.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-207.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-208.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "guiding-cases/guiding-209.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-21.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-210.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-211.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "guiding-cases/guiding-212.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-213.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-214.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-215.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-216.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-217.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-218.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-219.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-22.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-220.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-221.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-222.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-223.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-224.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-225.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-226.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-227.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-228.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-229.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-23.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-230.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-231.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-232.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-233.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-234.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-235.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-236.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-237.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-238.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-239.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-24.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-240.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-241.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-242.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-243.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-244.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-245.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-246.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-247.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-248.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-249.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-25.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-250.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-251.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-252.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-253.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-254.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-255.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-256.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-257.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-258.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-259.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-26.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-260.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-261.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-262.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-263.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-264.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-265.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-266.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-267.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-268.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-269.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-27.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-270.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-271.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-272.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-273.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-274.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-275.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-276.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-277.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-278.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-279.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-28.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-29.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-3.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-30.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-31.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-32.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-33.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-34.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-35.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-36.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-37.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-38.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-39.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-40.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-41.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-42.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-43.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-44.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-46.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-47.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-48.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-49.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-50.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-51.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-52.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-53.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-54.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-55.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-56.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-57.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-58.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-59.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-60.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-61.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-62.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-63.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-64.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-65.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-66.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-67.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-68.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-69.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-70.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-71.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-72.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-73.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-74.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-75.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-76.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-77.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-78.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-79.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-80.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-81.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-82.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-83.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-84.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-85.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-86.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-87.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-88.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-89.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-90.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-91.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-92.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-93.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-94.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-95.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-96.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-97.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "guiding-cases/guiding-98.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/guiding-99.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "guiding-cases/manifest.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/academic-degrees-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/accessibility-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/administrative-compulsion-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/administrative-license-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/administrative-penalty-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/administrative-procedure-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/administrative-reconsideration-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/advertising-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/anti-money-laundering-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/anti-monopoly-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/anti-telecom-fraud-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/anti-unfair-competition-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/arbitration-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/banking-supervision-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/civil-code.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/civil-procedure-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/civil-servant-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/company-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/compulsory-education-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/constitution.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/consumer-rights-protection-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/copyright-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/criminal-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/criminal-procedure-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/cybersecurity-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/data-security-law.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/e-commerce-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/electoral-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/enterprise-bankruptcy-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/family-education-promotion-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-0c62ac92a5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-0dde471e7c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-146502478a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-2362c1e1fb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-275e4188a4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-2cf76fed5c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-39630306fa.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-3d70a73e1c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-402d2531c5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-4fabe630ae.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-63ca994939.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-6791c7f4a5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-6ad0989eda.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-6cf3bc7853.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-7445a948fa.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/fljs-7a6f96795f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-89f8a1e2d4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-8c06267ed1.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/fljs-a378ed4a76.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-a432a9c875.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/fljs-ad3268a53a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-ca16691198.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-df297ae4b2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-e4676d8a76.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/fljs-f51e061c91.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/food-safety-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/foreign-investment-law.json",
+    "status": "existing"
+  },
+  {
+    "path": "laws/index.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/individual-income-tax-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/infectious-disease-prevention-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/insurance-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/jcfg-9eae0ea04c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/jcfg-de226e8632.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/jd-51e81a3c6d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/jd-f29327010a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/labor-contract-law.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/labor-dispute-mediation-arbitration-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/labor-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/land-administration-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-00ed05f188.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-018c2e44fb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-01a651529a.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-0316cb73fd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-0359d47817.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-05d312aece.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-06967a2de9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-0865f96a11.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-0974d25ee2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-097aa6e378.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-0a856adfd4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-0a9da86409.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-0b8f375f10.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-0bbec83d8d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-0c9bfb6c5b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-0cf006585b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-0e5808b898.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-0e5c9fc702.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-0e812f069c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-0ea9781c87.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-0ecd87eb8c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-100415b86b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-10af2de3d4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-10d8f262fd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-1136583e78.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-1142dcbdf8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-130dfa1c88.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-136f833219.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-15523ff71a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-15c3116ff5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-1642188a69.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-17715149bb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-19e7ce90b8.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-1a2ce25817.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-1a2ce7f6b3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-1af1abe0c0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-1b46c86e99.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-1be710e8ec.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-1ccece62eb.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-1e2db1f22a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-1fd1f2abbc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-21ad6d71b5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-229b398f65.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-230e7f72fe.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-24ace43176.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-25ea89368d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-2726773876.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-27b84a6eb0.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-29362025b8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-29614e4167.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-29a0fef23a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-2a1ac04584.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-2a77c84bf5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-2b120d8455.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-2b78b78598.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-2d9d1a0eb9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-2f83499859.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-312dc4cfaa.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-34014cf253.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-34727b030f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-34dde7ddf6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-370b894ed9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-373a1450f2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-380deebce1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-386c95cacd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-38dcae8b85.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-39e968d259.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-3a94164d1b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-3b0d2f905f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-3cfabcd7ed.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-3eaedf7e55.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-3f031d2e97.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-3f8de6abe5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-3f8def2873.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-40edb05366.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-41153190da.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-41e2571082.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-43678e6618.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-44659fa333.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-4625e957f3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-463876ad57.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-48be66e12d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-4a9aed9831.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-4d48e773d3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-4d9ca57549.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-50bb23401f.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-513089f397.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-52481143a9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-5323b557ef.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-571c241ce0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-574695b1a9.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-589af18f36.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-5a7576b5db.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-5b0dfbea59.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-5c441dcf6c.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-5cc255e0b2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-5ccbf2abf6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-5fd04c8db7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-6012917805.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-6226ba40d8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-62dadf2361.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-62f3c8b37e.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/law-6332aa3491.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-63d98aeca8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-66d712f396.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-684da6d3f7.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-68dce69e40.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-698dd68055.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-69ca17408c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-6e19f06baa.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-703831d503.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-71febd42f9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-74c36b1730.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-7679d0ee6d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-76dbec6a8a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-782a466a52.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-7962fdb163.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-7b8d952b7d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-7f379e5453.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-7fda437f4f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-809f00c0f4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-8198937445.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-83054aa703.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-8473bf900b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-86948d8df1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-86a496b2cc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-89005798e3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-899829ba27.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-89b9e7bc5b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-8b3c4bf6e5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-8c1b72ca54.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-8cb93801bb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-8d0e921fb4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-8d1cae694f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-8d296329b7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-8da82f8f8a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-8daf4a841f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-8eb7e663aa.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-9097e6079d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-922c974ba5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-94108ca2ea.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-945dc6f5af.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-94d4a693d0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-95ac930197.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-9737ffce50.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-97480b2073.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-98149596bd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-992a831900.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/law-9db26a8a65.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-9e0713ca90.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-9f4683e022.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-9f66b8a118.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-a00bdffd51.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-a011ca05bb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-a030e7117b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-a1a798e9ae.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-a31c3c6a0f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-a42df92478.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-a6471adb19.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-a6ba3b4982.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-a6eed84e72.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-a7458586db.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-a87353ba59.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-ab232ef031.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-ac3423e04f.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-ac622a2d4f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-ad403c637c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-ad55cb0044.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-ad781f06b3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-afd4174601.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-b6fc9c91eb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-b8c372474e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-b94c79783f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-b98897c6df.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-be07be63a3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-be2d352d0c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-becf00d568.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-c025646800.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-c0646902dd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-c0aab3faa9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-c19762ca25.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-c2aea0b856.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-c48cd7435d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-c674c950be.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-c7381e5758.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-c86388bc91.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-c8d75000a7.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-c944951e9e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-ccc60f022b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-cd0fc831d4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-cd2d84491d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-cd2f1f5b38.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-cd3b385dd1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-cd4d392750.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-cebfc66f11.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/law-cf97bb4be6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-d371151d30.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-d3a66d628b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-d3c54e7893.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/law-d42834f991.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-d6cb3d521f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-d717d3f81c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-d73888b844.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-d9518d9f38.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-d95503e396.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-dbe8fbcf0c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-dded1f7d3a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-dfa0cf7aeb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-e006aacc71.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-e51f180ab2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-e5c60e88ad.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-e65d684fa8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-e7a53a5b6b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-e7ac2bb046.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-e836804815.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-e837c631ef.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-e9e0721e2f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-eb1260c4a1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-eb714926aa.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-ebb23336cd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-ec3694af23.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-ec4c080866.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-ed05388bd7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-ede812eae9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-ee83238794.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-f13e45e11d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-f1bfd4b633.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-f37f36a6f3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-f44188c3ba.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-f45e145bbb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-f762d1c6cb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-f80aa26bfe.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-f92347d895.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/law-f9b2c09563.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-fcb28dddb5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-fd8bffc337.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-fe6358efe8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/law-fef59ac458.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/lawyers-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/legal-aid-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/legislation-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/military-service-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/minors-protection-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/national-emblem-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/national-flag-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/national-security-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/partnership-enterprise-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/patent-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/patriotic-education-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/peoples-police-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/personal-information-protection-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/physicians-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/product-quality-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/public-security-administration-punishments-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/road-traffic-safety-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/securities-law.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-00e6370631.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-00f233f02b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-010253b227.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-020979c457.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-022833b49d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-02a31d7163.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-036b92418f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-04de6e4f74.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-04ff98e860.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-055e0006a6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-05609c5692.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-066ef8b990.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-078c53d6b9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-095b1c053f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-09842f38ae.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-09d0062049.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-0a3eb3ed9a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-0afa4fd07c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-0b1f3279a7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-0b7997623f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-0bb4df4166.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-0c90d86229.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-0d48e78def.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-0e50d0dc4a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-0e8ee03c18.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-0ece161041.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-0f04f4e569.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-0fdd56c30a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1039b6e9c0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1061722245.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-10645b78a0.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-10d585a2f7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-11ed603120.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-11f797d62a.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-1200580625.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1254ed7ddf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-129f5a94e9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-12b05dfe3a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-13be900cdc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-13f6c00973.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1553edafd2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-15dfb328d6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1612075873.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-161aaf9c89.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-166ca40fae.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-18b8a885b3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-18f4e19e43.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-18f9b42c33.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1a098d31c0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1a35b55da6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1adafbac67.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1af10877cd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1b5c51359f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1cf46d65ad.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1db82fdee5.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-1dd3a7dc89.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1df0081e43.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1e03941979.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-1e6eb61efb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1ed22da75c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1f5bbba01b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1f6e12442f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1faad8e967.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1fe4407c82.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-1fe7aa7d93.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-200e251549.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-22b8649af7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-22c40a3d9d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-22da2d8661.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-23b7742cb0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-244b09f9d4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-2470d452f1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-24861481f6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-24f56c2dda.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-260aa5eda5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-269a103d92.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-27244ba301.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-276ae39d8e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-2789105814.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-27c1d8ee06.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-281f475c9e.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-28c8e6f808.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-292893a66d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-295c8025f9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-2a31e5a5d6.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-2a9333bfbd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-2af3b157e7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-2b05fefaa7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-2c7636e88e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-2df05ed068.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-2e5c7d7404.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-2e5e35cc7c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-2f380d026b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-2f55037c65.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-30c4341110.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-30cb6b12a1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-30edeba599.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-318f122995.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-321b527104.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-32f0762e8a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-339a58a32c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-340b2995f3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3429d85ae6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3492980330.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-34c6236565.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-34e1fd3612.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-34ecf1af7e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3510e6c804.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3530a31405.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-35bbaf79da.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3652baa6a1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-36acce3d8a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-37049576cc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-377083513d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-37aa163abc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-37fdaa6e8f.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-380598b63d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-384a5291b5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-387753f818.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-392e05c58d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3971d10e99.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3a1f300aea.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3a4377fbb4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3ab901d825.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3af76f45a5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3b3c6aa5cc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3b6a827660.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3bb0c1cbc4.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-3bf0dc924a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3c2089b4a1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3c2a88c456.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-3c4932e932.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3cb14e0551.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3cc4b3db42.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3cf6761f22.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3e3b4d572e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3ea83176db.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3f2bef822e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3f37220c5a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3f84d65f9b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-3f99606942.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-407a72d0d7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-40b8c51584.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-41489213c5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-41e4f7611a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-42c23a5d66.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-42e8ad9675.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-4347fa3d57.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-434c8802a4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-45585c65ef.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-4597c66534.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-45c7862cbe.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-45dada33fb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-46a39adcb1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-47398de6bd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-4834ac5f29.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-48ccf9c396.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-4a651b9d48.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-4a8afd39f6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-4af0353678.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-4ba5b4bd8a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-4c17364c5e.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-4c4a51de46.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-4c9f30098b.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-4df49e7113.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-4e35f2e452.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-4e52857700.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5010e64f14.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-50853febc0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-508fb6bac6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-511a706624.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-51236fecac.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-51431a6c91.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-520821ba98.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-532783f38c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-534fc6ec22.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-53615e65df.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-53af5c547f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-53d5afd57a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-53ed4d5678.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-53f6e7af33.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5422e7e1bd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-542a2a13c9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-54355dced6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5459665726.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-54beb7da71.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5532ee0bcc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-55af1fd655.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-55e2a6b670.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5665bb0761.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-56703abe9a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-56a02a0bbd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-571b7d6fd0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-573aa5be62.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-57921b3c0a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-585b3eead0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5a3b50164a.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-5a58f520f8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5a58f8191c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5af6c0616c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5afd68db76.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5cb823e9c9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5ccdaff9e2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5e193c2165.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5ea0be849b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5f6fa5b5cc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5fd17f3758.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-5fff062b76.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-605f71bd3c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-60c8dc21f0.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-611ec9267e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-61428a9de0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-61e9e3ba50.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-62e4f5e9c0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-637903d9e9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-639a663942.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-642216492a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-646bf496c3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-65b7d855c1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-660c68b2e6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-66d81ee604.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-67298c63dd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-6758b9a6eb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-67c03d00b7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-67d209d4ee.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-68018bffae.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-68a5bd01e9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-68aaed622d.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-68b7c97368.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-68ca3f8c29.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-697fcce549.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-6a1c87279a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-6a1ceb3f8f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-6a8b713c14.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-6a95d03a50.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-6b7b4f96d1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-6bbe3a88d0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-6c7f92da84.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-6ce2194891.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-6ce825c5bd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-6d321f4502.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-6f1b251b09.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-6f258ca037.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-6ffc4b711a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-705bcebfa1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-70d6c31601.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-713d67a562.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-73931872d3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-73e324fabb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-7484ae2cd0.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-74a95ea280.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-7602d989d0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-760b7b7019.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-7651a03831.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-76bdaf5b47.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-76dd437ee0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-773186b0cf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-77ce0eabbe.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-786acb65d1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-789c1a2b9c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-78adc59a71.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-7934a4cb77.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-7949978a75.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-79639c9f83.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-79b20b3f54.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-79fc8f1339.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-7a7d462340.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-7b9c3caefb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-7bd9b0e35f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-7c37a4e9eb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-7c86c3392f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-7c8e9e7dfa.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-7dbc19a972.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-7e3e393118.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-7e9d715a52.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-80ffa32063.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-81a42b5835.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-81f18a7fe2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-822907b60c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-82b729e94d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-83355ec6cf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-83c3e104ca.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-84747f77bc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-84ae754aa6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-84fa791d03.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-855a0254ff.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-8616d26d91.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-86989395ef.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-86a0d8d47e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-86ed8e7255.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-86ff030d78.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-87462f39d6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-875e2bfdc4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-886bccaa66.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-887ccc88e8.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-887eec0842.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-8a50b3a5a9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-8ae931af71.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-8bd18c3da3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-8ca331543a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-8cd1674776.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-8d14523cfa.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-8d302b1f9f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-8d948f9896.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-8dc7b79ba1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-8e1483c3ff.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-8e4b5fd882.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-8f38f29711.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-8fc5ad8238.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9077488239.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-90fe999d5c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-91159c9214.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-917f10283a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-91ed310b72.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-92a5dca4ca.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-92b5880257.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-93eced082c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-94013d063b.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-94041b8c62.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9406fec1c4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-94276cada4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-94c6697a8f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-95f80c9e60.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-96445ae0c9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-96892cd009.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-96ed36794f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-97284457f6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-973b0dfb96.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9743594718.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-979f468ab2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-989765d0d2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-99571e0aa2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-995febd7e8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-99b7dbc2dd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-99d5d7446a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9a7fc04491.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9aa8f6ba3f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9ae993df36.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9b0e2db5ad.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9b6416e149.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9d586ad5d6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9d6043ebde.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9e08296e84.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9e29e9615e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9e6213cbff.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9e96641d1b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9e99e955b2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-9f85300717.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-a099bf5dc3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-a12b56dc2e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-a172347b69.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-a18f980ac6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-a280bf0da7.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-a2df6ac48b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-a551a9931b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-a6532c1e8f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-a6af4a0ad4.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-a779446e73.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-a7bc8534b4.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/sfjs-a90bfe9cbd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-a9aa64a26c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-aac317f740.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ab7526a719.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ac86300d55.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ac9c40dbd2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ae3c258dcf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ae950db31e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-af36eac1b0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-af4ba54a30.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b0f609354c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b152a34067.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b28c1d7c0d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b296d68518.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b2bee72fe4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b4846a796b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b51e9a67d8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b572b3473b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b57e260dd0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b5fc775ee0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b69404deed.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b6b9ad78e2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b6d4d20fd1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b7967feb11.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b7dcaf3f02.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b94862e2b6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-b9db069bac.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ba563b4ca7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-bab82dc859.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-bb766d19f8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-bd6e4e45b0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-bd836aa652.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-bdbbf26eee.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-bdd02fc1e3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-bde12e5e02.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-be273b5275.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-be46f3bce8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-be94b01bb0.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-be96034cfa.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-bf725cd184.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-bf8b962188.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c02840d79a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c05c11ea9f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c22364fd06.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c2428faa93.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c24db22199.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c297ae05ee.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c2e32c544a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c318f0d3f1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c3dca7c59d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c434def4c9.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-c449d24a21.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c50322c31e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c59eb1f400.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c60b2e76da.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-c65ec9ede1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c7664d97e5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c7902e049e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c7982d66d4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c7fe05429b.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-c829112925.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c867336308.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c88f11d2ac.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-c89e08e348.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ca5ff73f0c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-cac693b883.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-cadac1a3c1.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-cb55747f61.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-cbcdaf7efe.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-cbd39aa13a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-cbf52bc30e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-cd253903e1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-cd828b7b60.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ce394ed3e1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d023a3c55c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d122d14599.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d134231361.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d15b79e582.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d28ea484fd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d2bcd03269.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d34664e63b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d369fc8f47.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/sfjs-d436ec6558.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d44284a5b3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d454aa6823.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d4e3efa9d9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d585b82af0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d5ba1f177f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d5d1a39aaf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d64ff07e46.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d694b3f6c3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d766ff3235.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d7cb6e4a4c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d8487d3073.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d8dcd1c323.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d9099fe771.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d913dd7e5d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d92526ec4f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d9565182f3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-d979866f84.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-da7fad7503.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-da9a83df57.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-danbao.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-db6242a83e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-dbb782658e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-dbf61abf13.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-dc298594d6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-dc74773e03.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-dcc8a5b8ec.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-dd0d1ce8d0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-dd93e75a41.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-de02113d64.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-deb1f99dd5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-df2df24bfe.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/sfjs-df877fa00b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-dfcf540bb9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e00d0f5af3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e0e69c96b1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e12c8827e8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e12fa6ad27.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e23320b273.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-e26622d386.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e271eee777.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e288d30bd9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e2bbb990f8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e32e6f39f7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e4109b30f8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e42a42b330.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e46dfc0900.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e4806afbdf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e4dbd27d97.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e5204204f2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e54e9f33b6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e5ec127498.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e630602fbf.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/sfjs-e73474684d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e75c964893.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e76e3b0345.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e783b1159c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e7e25b6df9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e7e323671e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e846dbee0d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e894dad9c5.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-e8c6d45b43.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-e8fc70bb60.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e9114bebef.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-e9f0eab960.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-eba782f291.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ebe486005e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ed4d5cd26d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-edfca08b2d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-edfe707cc3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ee3e4a0d6d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ef2405a198.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ef9972cb26.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-f01cbb59be.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-f09632af99.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-f0c9b0fc30.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-f0d48f76d6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-f1e92533a9.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-f228303b7e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-f2ad5e9031.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-f3d4a9cccc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-f556bd0818.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-f55778fc9a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-f67c9ef882.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-f68f2738d2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-f6977ea6ba.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-f8155f5a8d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-f874af669f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-f9151d7413.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-f91922d20f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-fb66131bcb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-fb6e048f09.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-fbc0c3c4ec.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-fc3b0ff1b7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-fc978552b4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-fcc48deab4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-fd34f5c23a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-fd4e2a506c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-fd623cbd8b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-fe24968be3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ff2a450263.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ffbeb8f6f7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-ffd78288f0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-gongsifa-3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-gongsifa-5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-jianshe.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-jiedai.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-laodong-1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-laodong-2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-maimai.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-mfd-hetong.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-mfd-hunyin-1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-mfd-hunyin-2.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/sfjs-mfd-jicheng.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-mfd-qinquan.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-mfd-shijian.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-mfd-wuquan.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-mfd-zongze.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-minsusong.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-renshen.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-shangpinfang.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sfjs-zhengju.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/social-insurance-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sole-proprietorship-enterprise-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/sports-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/tax-collection-administration-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/trade-union-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/trademark-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/urban-real-estate-administration-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/women-rights-protection-law.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/work-safety-law.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xza-1038e0a474.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xza-104a83e57e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xza-128e6d82e5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xza-178bc15fb1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xza-248a97da52.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xza-2feabd8957.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xza-52f493bdc9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xza-6a67cdd8c1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xza-85e34ccd42.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xza-afa30900bf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xza-b7e4bde1d7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xza-eeb5300c09.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-02898c1744.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-02efae68de.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0331e7431f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-033789fdf7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-03b432cf42.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-03c18805db.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-03e9e12647.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0408f5e309.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0504890178.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-050b347cfa.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-053420357c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-054984e696.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-054e7ab5b7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-05573644b5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-05ca39f964.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-061dd7a8cb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-06411adb38.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-06e1d1e089.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-084a3b73a1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-086d90830c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-08789e6993.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-089f15d0f7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-08c19b4feb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-09778d471a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0a5da69adc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0a8d640e2f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0bc6fbf48e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0c163098d2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0c1b6cb06b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0c31c0ddbc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0c7ac34b93.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-0c89fe4336.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0cf55e3449.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0cffc01a1b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0d3376da7e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0d4c9eabb5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0da3960405.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0ddd47bdb5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0de35ca915.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0def153edd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0f89698bcc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0f968d0374.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0fc3403a64.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-0ffbcb5f95.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-11532af5e7.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-1266391b81.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-12c99e2211.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-1339fb2933.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-135c663ae4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-13e945378e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-13f8fbc50e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-14ced300c0.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-1572b7d202.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-15774d5bea.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-16298e2784.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-165f33a3ba.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-16941a81ef.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-17e75eef7c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-185cf38f15.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-18a153281b.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-1912f3960d.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-198b242e6a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-19e1f97e57.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-1a0ec78f25.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-1a19f12c52.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-1ab87391ad.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-1b4c47e6fa.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-1be2033c4a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-1be7882d74.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-1c94beda58.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-1ce21544a2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-1d8b018b11.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-1d9e75519a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-1e7c77698c.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-1eea0c20b1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-1efa0a4539.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-204d5f1411.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-204fb98368.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-2127d022bf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-216c0516b3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-21723617a9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-217b330e27.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-217ea51371.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-21fa00a1c4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-246c579a3c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-24e5cbd207.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-257320b0d5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-25a057df68.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-25a11e26ca.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-25f76ae9c6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-266d98607a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-271bb7f46c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-277a917c4e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-294c9fbb79.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-295e8f0484.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-2977c4450d.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-2b99ea667d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-2caf8e50b8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-2d114901d5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-2d7094d357.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-2da8931ae1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-2dbab1e7f0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-2e1527ea37.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-2e84d82d27.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-2e84e85a7d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-2faba08526.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-2fbcf23605.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-302a8a47d6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-3042981313.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-304ba38ed9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-3132ff6346.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-317b536f79.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-317dd881e6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-31cde01316.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-322f2742fd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-32579eef56.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-32fa892b67.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-3321b9687f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-3376b07db8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-33e47672bc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-34457dbf56.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-3511ac6413.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-35f557c4f2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-362131a107.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-3649e33896.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-3659a76008.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-36830cb948.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-36ca8f78a4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-3706c7ca46.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-37a8180c17.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-381315c19a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-381dd303f7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-385cd7088e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-38c3da7c3e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-38dc6b8669.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-39248e0163.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-39740cd5fe.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-3a08abf240.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-3a50a288f1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-3a86b179d2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-3aa75a1669.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-3c56a489de.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-3e6aefbdaa.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-3f39744fce.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-3fea6d5ab6.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-3ff19f017a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-407f1f4291.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-408ce7c8b7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-4101419ec9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-414619875c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-417a4fa56c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-419af9b6a8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-42ee58c714.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-4317db0f61.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-437e9fc6e6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-43e88938df.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-4416d32b7f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-44a19bebc3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-45b08f3343.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-462f04cbc1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-4666fd14c5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-46eb22a1af.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-4722cfb0d1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-47969559aa.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-483303739a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-48bb20f0bc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-48e4551086.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-490d7fca4c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-493498d31e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-496c7b627a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-4a9f1ebbe2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-4ab0fd40f0.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-4bfe0ec4b7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-4c29541fd8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-4c7675d157.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-4cf4586d44.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-4d8cdb56d9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-4ea6b420e9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-4eb3304079.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-4ee24204c3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-4f99d9e92c.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-4f9eb311a0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5043e5376d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-504da49e3f.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-50da07d4b2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-50f5fff3c4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-515f9a40e3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-517196b5e3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-51d1ecff8f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5227ba7c66.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-528a8b9cbf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-52f67b3f67.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-544ac064a8.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-55413234f0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-55839d6be9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-558c210f2b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-55a8c9419a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-55eb65098d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-56cf5ae4ba.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-57050d7f47.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-57aa7710d8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-57c50aa311.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-57e04cb192.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5814000143.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5815708f5e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-58f07076ea.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-591516d9ae.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5a7cb0d490.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5aa8f0a32b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5ad1998a17.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5bab7207de.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5bc36a7274.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5c68a817b0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5ca5ce83c5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5ced8a6365.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5d2ef69c99.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5d748e0e9d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5d9b837472.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5de47b7922.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-5df5802d82.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5e04d60d2a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5ea55ce770.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5f43a3f2ef.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5f7a27ddf0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5fb19f8a48.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-5ffc3781ba.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6165298d37.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-6190872c29.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-624116147a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6266f3a300.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-62ab8a0584.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-63958e7404.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-63d4a171e6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6477577c2c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6567b79ebd.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-65969b5bd8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-65f1fa8229.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-662078a4f6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-66284338a8.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-66313404a6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-663d1e21d7.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-6720d534b3.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-68a0bd904d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-69600d2163.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6991f258bb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-69d39e6295.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6a2c038c8b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6a4e3d70d4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6a68111075.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6aa45af4d2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6aae81703b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6ab68bea88.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-6b55657330.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-6c02b8d2fb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6cb6b55884.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6d12c9ba16.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6d48a2f5a1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6e08829388.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6e7e0a61c7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6eb08fd160.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-6f16c79bea.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-6f58fc9619.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-705345e559.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-70695a43ee.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-70c3f5310f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-70ffb0e6c5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-7134f728b5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-715a4a92c6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-7190df39f2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-71d963de9c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-71f1e25ccd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-72d968b1d2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-72fb420df1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-733094fe41.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-7363280325.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-7364cc44f2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-736cedfd4d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-7414cdef7d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-7415f61236.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-75ed7f4a2d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-762dbf6f00.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-77091944d8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-7757817344.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-77a2079835.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-77b245c7c8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-782fd8d631.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-7902ee5694.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-799166e22b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-79d1935e52.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-79f99d6fd9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-7a1aa33bd2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-7b977506f7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-7baf5f750b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-7beb3692be.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-7cc9ecfbb5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-7d56ff3b5a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-7ed750009b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-811ea94c21.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-8129797195.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-814359b76c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-8191de5522.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-827afe68ef.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-82efe556e4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-83075cf9b1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-83b6b9f549.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-83e44907b1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-842fcb3f17.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-846df70989.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-84b8d3042f.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-84e95f7436.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-854e1d3408.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-85cfc33464.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-86d61d8317.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-87621080c1.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-87b24cbfd6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-87e30a5576.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-8843e68844.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-88edf9219d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-88ee378fb8.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-88f05ce01a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-8902341e35.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-8990c55479.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-89f829d370.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-8a92be2179.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-8aced7f142.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-8b16171ef5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-8c97b575ba.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-8ca169e595.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-8d5db78198.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-8d93217a83.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-8d99256fea.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-8de9728a3b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-8e4ae5638e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-8e59098ff5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-8e95136287.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-904064eee9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9062cda736.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9099263d86.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-90caa8ca29.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9123231dcb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-91e52eb2b0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9293188b53.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-92ed949374.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-930f51c87a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9327437f63.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-9349b4cbcc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9394b3e706.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-93c5a52d5d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-951af689e7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9570439875.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-96e88b7810.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-96efaed515.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-96f411a7e8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9705f30809.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-971546b132.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-98c8c3c76b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9946b356ee.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9954f7d3bf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-99d0bd7f0b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9ae98c0f30.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-9b05263064.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9bcba5eed2.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-9bcbe183b7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9be2f2967d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9c0728a702.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9c12e387c9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9c9b775070.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9db6e1e465.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9dd77de65c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9e3000ee3e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9e536286c1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-9f85a0a4ae.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a02bd1a78b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a08a67b2b4.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-a09d8b177d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a0ae8eb36c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a0d2813ed8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a1d8856e12.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a3101de5bd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a360abf690.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a3c577d934.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-a493ac26b0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a4d0fcf3f9.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-a598b3a155.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a5c4f8f021.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-a5d6a577fb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a688723eab.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a6b2705ead.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a6f125d022.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a6f607a6d0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a714e52d69.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-a76983f476.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-a8203a7456.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a8334491c9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a92a0a028d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-a94c132a5e.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-a9fbd060c9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-aa0f6f833e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-aa144476a2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-aa5048269a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-aa6b58b949.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-aa7c645e10.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-aac036d207.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-ab0df88e63.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ab866d89a8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-abb0d7e691.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-abb4bf6073.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-abcc95980d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ac265f5311.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ad23d847e6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ad3deb6aa7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ae05de8a70.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ae84126d8d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-af5a1051f0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b0572fb002.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b1c9f92ba4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b1cacd55ad.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b2c4cea739.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b356a8d216.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b3de499071.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b420c03d54.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b474a7f083.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b4de4da5dd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b4fe59ac9d.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-b5ce851f8e.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-b658b32c37.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b66e1d1b46.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b6e3500bf6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b712f1e701.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b7830041eb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b86aba9ee5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b92edb9455.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b9307ee895.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-b988a1b89c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ba18a031f8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ba25524393.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ba75c20b8a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ba8af45760.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-bad5521531.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-bb12247d8b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-bb9fa75681.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-bc00795860.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-bc9354a6a4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-bcade48afd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-bcc950e2bc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-bd6cc8ceea.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-bdf90c13bd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-be1e7a35fd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-be30ceab73.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-be33de886d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-be6466c23d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-be8c32ff08.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-beb231eb18.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-bf2f79cbe4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-bf3f89fa4e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-bf405df092.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-bf9e813afb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-c1477c251f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-c29be2fbb5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-c318bd89a5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-c3b69a4200.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-c567825465.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-c574600125.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-c58a045bc2.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-c6c4169ccc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-c8ff6beb7c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-c962f8d004.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ca052cb4fa.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ca36f929fb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ca46f7e514.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-caa02b145f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-cabc6ee10d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-caf9f56937.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-cb0ed119fc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-cbda2a3079.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-cbf9f70671.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ccad4c984b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ccf2670e24.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-cd0bbeeda4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-cd196f0a17.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-cda367324c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-cdbe58832f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ce892f0b66.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-cf169ab24f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-cf1be4d767.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-cf2c0770f6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d03f50b990.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d0d74f67c4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d0ff3c6806.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d157521bb4.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-d16ec951c1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d1b47faa67.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d1dc0e765a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d20f944249.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d2417d0cf1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d26d914458.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d26e7990e5.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-d28b02bd1b.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-d2af253fb9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d34e23ff9d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d35bb19a25.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d3685ade11.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d38121ed12.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d383be19c6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d4b8effc3c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d50e4219ee.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d63301a425.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d680b2fbad.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d6df32eba9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d6dfdfee76.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d755cdf1bb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d84bba3b01.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d886ed0854.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-d987f71050.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-da0af852ff.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-da63208bf0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-db834dfa0a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-dbb27c386c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-dbdf333b8e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-dc17b2d6dc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-dc1ba58404.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-dc444ae313.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-dc5d3024e7.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-dcd8504136.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-dd139023d8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-dd9ce22653.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-de76162b20.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-df4e2225a1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-df7012b70c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-df77f99eb9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-df8cc33003.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-df951803c0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-e060b02885.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-e066ab814f.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-e09c123fa0.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-e0b22a0b58.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-e279f9df9d.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-e4067d5a9e.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-e42e25ba3f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-e506c02a7e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-e5df0e3284.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-e6787f52f1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-e69a005068.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-e6dcd7c1d5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-e7efab39a4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-e82b0e99b5.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-e8b325272f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-e935bfb2bb.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-e9d0a93757.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-e9e9043bd9.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ea00a51b40.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-eacfde1e30.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-eb1e076285.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ebf4b2cc6a.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-ebfeea2a23.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-ec06c7d559.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-ec1e33434c.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-ec5eb2c922.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ecee814457.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ee3f445e94.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ee5342b684.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ee9919d7be.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-eeb591313f.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-eedf460744.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ef08b23fb1.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ef81113144.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f01f64e683.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f07d5e38c8.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-f0d25a7406.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f0e3860042.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f0f48bc997.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f101c9f7fe.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f152ff31a0.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f1a62043ae.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f1f714a8c4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f258bae3f6.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f272d9160c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f2ab0160cd.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f2b6b5b9bf.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-f2d68ccb0c.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-f2edbf3dd8.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f2f0d2ba01.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f31147af3b.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f3800a469e.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f3cb6f0536.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "laws/xzfg-f3e48f7006.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f408efe3cc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f4e0da3714.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f523745ffc.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f6994bce14.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f6a43a916c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f6ed75f383.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f764e4b761.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f86d163d1c.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f93d5bc512.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-f9aec442bf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f9edd74d60.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-f9fe6d3aa4.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-fa4e684f05.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-fd3339a11a.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-fdd518fce5.json",
+    "status": "downloaded_retry"
+  },
+  {
+    "path": "laws/xzfg-fdd7f41db5.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-fe4fe91acf.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ff23bb1248.json",
+    "status": "downloaded"
+  },
+  {
+    "path": "laws/xzfg-ff7db8c74d.json",
+    "status": "downloaded"
+  }
+]
