@@ -6,6 +6,8 @@
 import json
 import os
 import subprocess
+import time
+from urllib.parse import urlencode
 import urllib.error
 import urllib.request
 
@@ -163,6 +165,33 @@ class ZhihuProvider:
         return evidence
 
 
+class ZhihuHTTPProvider:
+    """Official public-content search; server-side secret only."""
+    def __init__(self, secret): self.secret=secret
+    @property
+    def configured(self): return bool(self.secret)
+    def search(self, question):
+        if not self.configured: raise NotConfigured('未配置知乎授权')
+        url='https://developer.zhihu.com/api/v1/content/zhihu_search?'+urlencode({'Query':question,'Count':5})
+        request=urllib.request.Request(url,headers={'Authorization':'Bearer '+self.secret,'X-Request-Timestamp':str(int(time.time())),'Content-Type':'application/json'})
+        try:
+            with urllib.request.urlopen(request,timeout=45) as response: data=json.loads(response.read(2000000))
+        except urllib.error.HTTPError as e: raise ProviderError('知乎搜索返回 HTTP '+str(e.code)) from None
+        except (urllib.error.URLError,OSError,ValueError): raise ProviderError('知乎搜索不可达或响应无效') from None
+        if not isinstance(data,dict) or data.get('Code')!=0:raise ProviderError('知乎搜索业务请求失败')
+        payload=data.get('Data',{});rows=payload.get('Items') if isinstance(payload,dict) else None
+        if not isinstance(rows,list):raise ProviderError('知乎搜索响应结构无效')
+        mapped=[]
+        for row in rows:
+            if not isinstance(row,dict):continue
+            mapped.append({'title':row.get('Title'),'url':row.get('Url'),'excerpt':row.get('ContentText'),'year':None})
+        evidence=ZhihuProvider.normalize(mapped)
+        for item in evidence:
+            item['source']='知乎开放平台搜索';item['jurisdiction']=None
+            item['notice']='社区检索摘要；年份与适用法域未核验，不构成法律依据'
+        return evidence
+
+
 def none_providers():
     return LLMProvider(), ZhihuProvider()
 
@@ -182,4 +211,4 @@ def load_providers(config=None):
         api_style=_env('LLM_API_STYLE') or llm_cfg.get('api_style', 'anthropic'),
         timeout=llm_cfg.get('timeout', DEFAULT_TIMEOUT),
     )
-    return llm, ZhihuProvider(command, zhihu_cfg.get('timeout', DEFAULT_TIMEOUT))
+    return llm, (ZhihuHTTPProvider(_env('ZHIHU_ACCESS_SECRET')) if _env('ZHIHU_ACCESS_SECRET') else ZhihuProvider(command, zhihu_cfg.get('timeout', DEFAULT_TIMEOUT)))

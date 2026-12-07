@@ -75,7 +75,7 @@ class App:
         base['evidence']=evidence
         if not llm.configured:
             return dict(base,status='provider_unavailable',notice='未配置大模型接口，未发起外部请求；证据列表仅来自已配置的检索源')
-        if not evidence: base['errors'].append({'provider':'llm','message':'无外部证据，未请求模型'})
+        if not evidence: base['errors'].append({'provider':'llm','message':'无外部证据；仅允许提示证据不足'})
         prompt=self.research_prompt(data,question,evidence)
         try: base['analysis']=llm.complete(SYSTEM_PROMPT,prompt)
         except ProviderError as e:
