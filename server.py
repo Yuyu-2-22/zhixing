@@ -5,6 +5,7 @@ from pathlib import Path
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit, parse_qs
 from data_access import DataStore
+from frontend_compat import dispatch as frontend_dispatch
 from providers import NotConfigured, ProviderError, load_providers
 
 ROOT = Path(__file__).resolve().parent
@@ -96,6 +97,8 @@ class App:
 
     def _dispatch(self,method,path,body,token):
         url=urlsplit(path); parts=url.path.strip('/').split('/'); query=parse_qs(url.query)
+        compat=frontend_dispatch(self,method,url.path,body,token,Fault)
+        if compat is not None: return compat
         if method=='GET' and url.path=='/health':
             llm,zhihu=self.provider_set()
             return {'status':'ok','catalog_count':len(self.catalog),'provider_configured':llm.configured,
@@ -173,7 +176,7 @@ def handler(app):
             except (Fault,ValueError,TypeError) as e:
                 code=getattr(e,'status',422); raw=json.dumps({'error':str(e)},ensure_ascii=False).encode(); content='application/json; charset=utf-8'
             self.send_response(code); self.send_header('Content-Type',content); self.send_header('Content-Length',str(len(raw))); self.send_header('Cache-Control','no-store'); self.send_header('X-Content-Type-Options','nosniff'); self.end_headers(); self.wfile.write(raw)
-        do_GET=do_POST=do_PATCH=run_request
+        do_GET=do_POST=do_PATCH=do_PUT=run_request
     return Handler
 
 if __name__=='__main__':
